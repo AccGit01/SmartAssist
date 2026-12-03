@@ -1,0 +1,2 @@
+# SmartAssist
+AI assistant project 
